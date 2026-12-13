@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "shining-force-iii-saturn-toolkit",
+  "name": "Shining Force III: Scenario 1 Co-op Kit",
+  "system": "Sega Saturn",
+  "edition": "USA v1.0",
+  "mode": "2-8 players command armies together",
+  "requirements": "Shining Force III: Scenario 1 USA v1.0 ROM, Sega Saturn emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/shining-force-iii-saturn-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
